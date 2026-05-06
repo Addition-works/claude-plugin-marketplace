@@ -1,0 +1,25 @@
+{
+  "$schema": "https://claude.ai/schemas/marketplace.json",
+  "name": "org-name-plugins",
+  "description": "Claude plugins for [Organization Name]",
+  "owner": {
+    "name": "[Organization Name]",
+    "email": "contact@example.com"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "plugin-template",
+      "source": "./plugins/plugin-template",
+      "description": "[Replace with plugin description]",
+      "version": "1.0.0",
+      "author": {
+        "name": "[Author or Team Name]"
+      },
+      "category": "productivity",
+      "tags": []
+    }
+  ]
+}

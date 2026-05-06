@@ -1,0 +1,11 @@
+{
+  "name": "plugin-template",
+  "description": "[Replace with plugin description]",
+  "version": "1.0.0",
+  "mcpServers": {
+    "plugin-template": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.js"]
+    }
+  }
+}
